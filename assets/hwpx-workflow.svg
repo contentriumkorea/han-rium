@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="390" viewBox="0 0 1200 390" role="img" aria-labelledby="title desc">
+  <title id="title">han rium HWPX 편집 흐름</title>
+  <desc id="desc">HWPX 문서를 열고 한국어 본문과 표를 편집한 뒤 HWPX로 저장하는 흐름도</desc>
+  <defs>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#31547B"/><stop offset="1" stop-color="#527DA4"/></linearGradient>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#8297AE"/></marker>
+  </defs>
+  <rect x="1" y="1" width="1198" height="388" rx="24" fill="#F5F7FA" stroke="#D9E1E9" stroke-width="2"/>
+  <text x="54" y="57" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="17" font-weight="700" letter-spacing="2" fill="#56708B">A DOCUMENT WORKFLOW</text>
+  <g font-family="Pretendard, 'Malgun Gothic', sans-serif">
+    <g transform="translate(55 105)">
+      <rect width="300" height="205" rx="18" fill="#FFFFFF" stroke="#DCE3EA" stroke-width="2"/>
+      <circle cx="42" cy="42" r="22" fill="#E9EFF5"/><text x="42" y="49" text-anchor="middle" font-size="18" font-weight="700" fill="#31547B">01</text>
+      <path d="M94 37h42l18 18v70H94Z" fill="#E7EDF3" stroke="#71849A" stroke-width="3"/><path d="M136 37v20h18M104 72h36m-36 12h36m-36 12h27" fill="none" stroke="#71849A" stroke-width="3" stroke-linecap="round"/>
+      <text x="35" y="158" font-size="23" font-weight="700" fill="#203244">문서 열기</text><text x="35" y="184" font-size="15" fill="#627488">HWPX를 불러오거나 새 문서 시작</text>
+    </g>
+    <path d="M376 206h72" stroke="#8297AE" stroke-width="4" marker-end="url(#arrow)"/>
+    <g transform="translate(450 105)">
+      <rect width="300" height="205" rx="18" fill="#FFFFFF" stroke="#DCE3EA" stroke-width="2"/>
+      <circle cx="42" cy="42" r="22" fill="#E9EFF5"/><text x="42" y="49" text-anchor="middle" font-size="18" font-weight="700" fill="#31547B">02</text>
+      <rect x="92" y="39" width="145" height="82" rx="8" fill="#F1F4F7" stroke="#71849A" stroke-width="3"/><path d="M108 59h111m-111 14h92m-92 14h102" stroke="#9EADBB" stroke-width="4" stroke-linecap="round"/><path d="m208 108 21 22" stroke="#E28B57" stroke-width="5" stroke-linecap="round"/>
+      <text x="35" y="158" font-size="23" font-weight="700" fill="#203244">본문과 표 편집</text><text x="35" y="184" font-size="15" fill="#627488">텍스트·문단·기본 표를 다듬기</text>
+    </g>
+    <path d="M771 206h72" stroke="#8297AE" stroke-width="4" marker-end="url(#arrow)"/>
+    <g transform="translate(845 105)">
+      <rect width="300" height="205" rx="18" fill="url(#accent)"/>
+      <circle cx="42" cy="42" r="22" fill="#FFFFFF" opacity=".17"/><text x="42" y="49" text-anchor="middle" font-size="18" font-weight="700" fill="#FFFFFF">03</text>
+      <path d="M108 59h78a10 10 0 0 1 10 10v48a10 10 0 0 1-10 10h-78a10 10 0 0 1-10-10V69a10 10 0 0 1 10-10Z" fill="#FFFFFF" opacity=".94"/><path d="m119 87 14 14 37-39" fill="none" stroke="#3A6D92" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="35" y="158" font-size="23" font-weight="700" fill="#FFFFFF">HWPX로 저장</text><text x="35" y="184" font-size="15" fill="#DFEAF4">다시 열어 저장 결과 확인</text>
+    </g>
+  </g>
+</svg>

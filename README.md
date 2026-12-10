@@ -58,7 +58,7 @@ Windows 10/11 x64와 인터넷 연결이 필요합니다. 온라인 설치기를
 - 문자열 찾기와 바꾸기, Undo와 Redo
 - 기본 표 만들기, 셀 이동과 일부 행·열 편집
 - 간단한 여러 문서 구역 사이의 쪽 이동·쪽/줄 찾아가기
-- PDF 내보내기에서 SQUEEZE 문단이 실제 글꼴 폭으로 한 줄에 들어갈 때만 내보냅니다. 폭 축소는 하지 않으며 한 줄에 들어가지 않으면 거부합니다.
+- PDF 내보내기는 일부 보존 줄 배치와 제한된 독립 조판을 지원합니다. 한 줄 텍스트 전용 SQUEEZE 문단은 자연 폭을 넘으면 글자 모양을 가로 축소해 한 줄에 맞춥니다. 다중 행과 폭 압축이 필요한 개체 혼합은 거부하며 PDF·인쇄 전체 동등성은 검증되지 않았습니다.
 - HWPX 새 문서, 열기, 저장
 
 지원되는 명령과 검증 범위는 버전마다 추가됩니다. 자세한 현황은 [적용 범위와 제한](#적용-범위와-제한)을 확인하세요.
@@ -91,9 +91,9 @@ han rium은 한컴 한글과 별도로 개발하는 미리보기 문서 편집�
 
 | 버전 | 파일 | SHA-256 |
 | :--- | :--- | :--- |
-| v0.2.2 | `han-rium-setup.exe` | `23088510ff147bc7be35fe6ac6515d97674c501ba0d6c50c24580d1a8eab3ae8` |
-| v0.2.2 | `han-rium-windows-x86_64.zip` | `6e1cb6e9b91d776941e12b114f622e4aa5a20a06ef041820a4c6db4ff870b883` |
-| v0.2.2 | `han-rium-portable-windows-x86_64.zip` | `49facf7ed4e5accd8a73c18de3facf1ac33b3e50248c3afd2f6fae89b299388b` |
+| v0.2.3 | `han-rium-setup.exe` | `c7fcc69c3cdfbdda94fa02886bced129f3ab7900e14a6a8460d6cc1744025b22` |
+| v0.2.3 | `han-rium-windows-x86_64.zip` | `b263c46854608ed1d41f9a83b4c5827355e4c285a5172c619cb5d4a896841d02` |
+| v0.2.3 | `han-rium-portable-windows-x86_64.zip` | `fd51d0c751db9a3f39cd2fa657c0349f5d1a445c5780302595ad1937ee00e7b7` |
 
 <details>
 <summary><strong>설치 등록과 검증 범위</strong></summary>

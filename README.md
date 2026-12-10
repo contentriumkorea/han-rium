@@ -86,19 +86,13 @@ han rium은 한컴 한글과 별도로 개발하는 미리보기 문서 편집�
 
 설치기와 실행 파일은 Authenticode 코드 서명되지 않았습니다. Windows에서 게시자를 확인할 수 없는 경고가 나타날 수 있습니다. 보안 경고를 끄지 말고 공식 GitHub 릴리스에서 받은 파일인지와 아래 SHA-256을 확인하세요.
 
-### 파일 해시
+### 현재 정식 배포 파일 해시
 
 | 버전 | 파일 | SHA-256 |
 | :--- | :--- | :--- |
 | v0.2.1 | `han-rium-setup.exe` | `812AC18D40E5A5165DE4DF689F2A8015390CCE9AE5CFC3E65EA268B34438410D` |
 | v0.2.1 | `han-rium-windows-x86_64.zip` | `DDAD54399A176C59452423C866E80088FBB86AB0EADC116DA693ECCCA935EB22` |
 | v0.2.1 | `han-rium-portable-windows-x86_64.zip` | `7B3D317ABB8559456CBB392F1BB55881D3068C64BC557DF3CE301B793BA1DF34` |
-| v0.2.0 | `han-rium-setup.exe` | `B582E1DC611EEE9688E892C1F7AC1EE8646EB73E7A50F75595CE1C78C99CECF8` |
-| v0.2.0 | `han-rium-windows-x86_64.zip` | `060903366AF99DEC3DC34B059548B467FB2F57C75952D972BE5545976ED4012B` |
-| v0.2.0 | `han-rium-portable-windows-x86_64.zip` | `0F786034E5D1EA047F409902D51F8783BD758D16D30BCD988BE26B0EBA5F13BA` |
-| v0.1.0 | `han-rium-setup.exe` | `E9B5355CE13A239301CE1C192AE259933FB4775D9B8D0A4C8C7495195C809154` |
-| v0.1.0 | `han-rium-windows-x86_64.zip` | `8B2BA17D88239DD63DC5016A34D5C39B1BFC881CDB62A485CE4997A4EA445672` |
-| v0.1.0 | `han-rium-portable-windows-x86_64.zip` | `9D05644AC55FA3447BF816CA8A98CD663F25710F3ADDD2A08BF691B5BAD345B1` |
 
 <details>
 <summary><strong>설치 등록과 검증 범위</strong></summary>

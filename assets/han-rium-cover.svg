@@ -13,7 +13,7 @@
     <text x="86" y="99" font-size="17" font-weight="600" letter-spacing="4" fill="#AFC3D8">CONTENTRIUM  /  DOCUMENT EDITOR</text>
     <text x="82" y="194" font-size="62" font-weight="700" letter-spacing="-2">han rium</text>
     <text x="86" y="244" font-size="24" fill="#D7E1EA">한국어 문서를 만들고 다듬는 독립 편집기</text>
-    <text x="86" y="294" font-size="16" fill="#AFC3D8">Windows x64 · HWPX 중심 · preview 0.1.0</text>
+    <text x="86" y="294" font-size="16" fill="#AFC3D8">Windows x64 · HWPX 중심 · preview 0.2.0</text>
   </g>
   <g filter="url(#shadow)" transform="translate(766 48) rotate(5 160 145)">
     <rect x="37" y="22" width="254" height="300" rx="14" fill="#BFCBDA" opacity=".7"/>

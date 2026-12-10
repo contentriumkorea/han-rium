@@ -38,7 +38,7 @@ Windows 10/11 x64와 인터넷 연결이 필요합니다. 온라인 설치기를
 | 01 · HWPX 문서 | 02 · 본문 편집 | 03 · 표와 쪽 설정 |
 | :--- | :--- | :--- |
 | **열고 저장하기** | **한국어 글쓰기** | **기본 구조 다듬기** |
-| 새 문서를 만들고 HWPX 파일을 열어 편집한 내용을 저장합니다. | 본문·문단 편집, 찾기와 바꾸기, 실행 취소와 다시 실행을 지원합니다. | 일부 글자·문단·용지 설정과 기본 표 편집을 지원합니다. |
+| 새 문서를 만들고 HWPX 파일을 열어 편집한 내용을 저장합니다. | 본문·문단 편집, 찾기와 바꾸기, 실행 취소와 다시 실행을 지원합니다. | 일부 글자·문단·용지 설정, 기본 표 편집, 간단한 여러 구역 간 쪽 탐색을 지원합니다. |
 
 ## 사용 모습
 
@@ -56,6 +56,7 @@ Windows 10/11 x64와 인터넷 연결이 필요합니다. 온라인 설치기를
 - 본문 입력과 문단 나누기, 일부 문자·문단 서식
 - 문자열 찾기와 바꾸기, Undo와 Redo
 - 기본 표 만들기, 셀 이동과 일부 행·열 편집
+- 간단한 여러 문서 구역 사이의 쪽 이동·쪽/줄 찾아가기
 - HWPX 새 문서, 열기, 저장
 
 지원되는 명령과 검증 범위는 버전마다 추가됩니다. 자세한 현황은 [적용 범위와 제한](#적용-범위와-제한)을 확인하세요.
@@ -84,13 +85,16 @@ han rium은 한컴 한글과 별도로 개발하는 미리보기 문서 편집�
 
 설치기와 실행 파일은 Authenticode 코드 서명되지 않았습니다. Windows에서 게시자를 확인할 수 없는 경고가 나타날 수 있습니다. 보안 경고를 끄지 말고 공식 GitHub 릴리스에서 받은 파일인지와 아래 SHA-256을 확인하세요.
 
-### v0.1.0 파일 확인
+### 파일 해시
 
-| 파일 | SHA-256 |
-| :--- | :--- |
-| `han-rium-setup.exe` | `E9B5355CE13A239301CE1C192AE259933FB4775D9B8D0A4C8C7495195C809154` |
-| `han-rium-windows-x86_64.zip` | `8B2BA17D88239DD63DC5016A34D5C39B1BFC881CDB62A485CE4997A4EA445672` |
-| `han-rium-portable-windows-x86_64.zip` | `9D05644AC55FA3447BF816CA8A98CD663F25710F3ADDD2A08BF691B5BAD345B1` |
+| 버전 | 파일 | SHA-256 |
+| :--- | :--- | :--- |
+| v0.2.0 | `han-rium-setup.exe` | `B582E1DC611EEE9688E892C1F7AC1EE8646EB73E7A50F75595CE1C78C99CECF8` |
+| v0.2.0 | `han-rium-windows-x86_64.zip` | `060903366AF99DEC3DC34B059548B467FB2F57C75952D972BE5545976ED4012B` |
+| v0.2.0 | `han-rium-portable-windows-x86_64.zip` | `0F786034E5D1EA047F409902D51F8783BD758D16D30BCD988BE26B0EBA5F13BA` |
+| v0.1.0 | `han-rium-setup.exe` | `E9B5355CE13A239301CE1C192AE259933FB4775D9B8D0A4C8C7495195C809154` |
+| v0.1.0 | `han-rium-windows-x86_64.zip` | `8B2BA17D88239DD63DC5016A34D5C39B1BFC881CDB62A485CE4997A4EA445672` |
+| v0.1.0 | `han-rium-portable-windows-x86_64.zip` | `9D05644AC55FA3447BF816CA8A98CD663F25710F3ADDD2A08BF691B5BAD345B1` |
 
 <details>
 <summary><strong>설치 등록과 검증 범위</strong></summary>
@@ -108,7 +112,7 @@ han rium은 한컴 한글과 별도로 개발하는 미리보기 문서 편집�
 <details>
 <summary><strong>English overview</strong></summary>
 
-han rium is an independent preview document editor for Windows 10/11 x64. It can create, open, edit, and save HWPX documents, with a developing set of text, paragraph, and table features. It is not feature-equivalent to Hancom Hangeul; HWP5 and many advanced layout, object, review, security, macro, and settings workflows remain unsupported or unverified. The online installer fetches the latest stable package and requires .NET Framework 4.7.2 or later. The installer and executable are not Authenticode-signed. The portable package includes the Microsoft runtime and third-party notices.
+han rium is an independent preview document editor for Windows 10/11 x64. It can create, open, edit, and save HWPX documents, with a developing set of text, paragraph, table, and simple multi-section page-navigation features. It is not feature-equivalent to Hancom Hangeul; HWP5 and many advanced layout, object, review, security, macro, and settings workflows remain unsupported or unverified. The online installer fetches the latest stable package and requires .NET Framework 4.7.2 or later. The installer and executable are not Authenticode-signed. The portable package includes the Microsoft runtime and third-party notices.
 
 </details>
 

@@ -54,6 +54,7 @@ Windows 10/11 x64와 인터넷 연결이 필요합니다. 온라인 설치기를
 <summary><strong>편집 범위 예시 보기</strong></summary>
 
 - 본문 입력과 문단 나누기, 일부 문자·문단 서식
+- 참조 순서를 현재 설치 글꼴에 맞춰 거르는 다음·이전 글꼴 순환(Alt+Shift+F/G). 다른 PC의 정확한 순서는 아직 검증되지 않았습니다.
 - 문자열 찾기와 바꾸기, Undo와 Redo
 - 기본 표 만들기, 셀 이동과 일부 행·열 편집
 - 간단한 여러 문서 구역 사이의 쪽 이동·쪽/줄 찾아가기
@@ -89,6 +90,9 @@ han rium은 한컴 한글과 별도로 개발하는 미리보기 문서 편집�
 
 | 버전 | 파일 | SHA-256 |
 | :--- | :--- | :--- |
+| v0.2.1 | `han-rium-setup.exe` | `812AC18D40E5A5165DE4DF689F2A8015390CCE9AE5CFC3E65EA268B34438410D` |
+| v0.2.1 | `han-rium-windows-x86_64.zip` | `DDAD54399A176C59452423C866E80088FBB86AB0EADC116DA693ECCCA935EB22` |
+| v0.2.1 | `han-rium-portable-windows-x86_64.zip` | `7B3D317ABB8559456CBB392F1BB55881D3068C64BC557DF3CE301B793BA1DF34` |
 | v0.2.0 | `han-rium-setup.exe` | `B582E1DC611EEE9688E892C1F7AC1EE8646EB73E7A50F75595CE1C78C99CECF8` |
 | v0.2.0 | `han-rium-windows-x86_64.zip` | `060903366AF99DEC3DC34B059548B467FB2F57C75952D972BE5545976ED4012B` |
 | v0.2.0 | `han-rium-portable-windows-x86_64.zip` | `0F786034E5D1EA047F409902D51F8783BD758D16D30BCD988BE26B0EBA5F13BA` |

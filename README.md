@@ -57,6 +57,7 @@ Windows 10/11 x64와 인터넷 연결이 필요합니다. 온라인 설치기를
 - 참조 순서를 현재 설치 글꼴에 맞춰 거르는 다음·이전 글꼴 순환(Alt+Shift+F/G). 다른 PC의 정확한 순서는 아직 검증되지 않았습니다.
 - 문자열 찾기와 바꾸기, Undo와 Redo
 - 기본 표 만들기, 셀 이동과 일부 행·열 편집
+- 표 세로 블록의 제한된 행 정렬: 한 열의 텍스트를 기준으로 행 전체를 옮깁니다. 병합 셀·머리글은 거부하며 한글 원본 동등성은 미검증입니다.
 - 간단한 여러 문서 구역 사이의 쪽 이동·쪽/줄 찾아가기
 - PDF 내보내기는 일부 보존 줄 배치와 제한된 독립 조판을 지원합니다. 한 줄 텍스트 전용 SQUEEZE 문단과 표 셀을 자연 폭이 넘으면 가로 축소해 한 줄에 맞춥니다. 다중 줄 캐시, 이미지·중첩 표 등 개체가 포함된 SQUEEZE 셀은 거부하며 PDF·인쇄 전체 동등성은 검증되지 않았습니다.
 - HWPX 새 문서, 열기, 저장
@@ -91,9 +92,9 @@ han rium은 한컴 한글과 별도로 개발하는 미리보기 문서 편집�
 
 | 버전 | 파일 | SHA-256 |
 | :--- | :--- | :--- |
-| v0.2.4 | `han-rium-setup.exe` | `367b3490510ba82c4586c2489ef568f98cf30d0b013341abb507b44f429c6b20` |
-| v0.2.4 | `han-rium-windows-x86_64.zip` | `32b0808e7e2e9c9ecb6d4ae4e1490008b4fb8d33e7d68407f98077e91d41273e` |
-| v0.2.4 | `han-rium-portable-windows-x86_64.zip` | `778df806b2c5db97aeceaa61812235a606f208a5771f6b300fa054b19b616d83` |
+| v0.2.7 | `han-rium-setup.exe` | `C67916036F02EE967863CFD978FA1F1D1CD25ADF2D492850AA5ABA30F9BB1E1E` |
+| v0.2.7 | `han-rium-windows-x86_64.zip` | `6F17BA0B6E5E87739174F5748293FD278250931F99A99231118E3AC3E26BD0D4` |
+| v0.2.7 | `han-rium-portable-windows-x86_64.zip` | `F5DD903F4D8F9F962F8E506A568C4ACC0DEA942D8BE24CD92025CBC52E0C3D41` |
 
 <details>
 <summary><strong>설치 등록과 검증 범위</strong></summary>

@@ -63,6 +63,7 @@ Windows 10/11 x64와 인터넷 연결이 필요합니다. 온라인 설치기를
 - 사용자 설정에서 한글 2016/MS Office 2016 단축키 프로필, 명령별 조합, han rium 전용 JSON 모음을 편집할 수 있습니다. 프로필별 입력 모드만 노출하며 필드 전용·네이티브 한글 모음은 미지원입니다.
 - 간단한 여러 문서 구역 사이의 쪽 이동·쪽/줄 찾아가기
 - PDF 내보내기는 일부 보존 줄 배치와 제한된 독립 조판을 지원합니다. 한 줄 텍스트 전용 SQUEEZE 문단과 표 셀을 자연 폭이 넘으면 가로 축소해 한 줄에 맞춥니다. 다중 줄 캐시, 이미지·중첩 표 등 개체가 포함된 SQUEEZE 셀은 거부하며 PDF·인쇄 전체 동등성은 검증되지 않았습니다.
+- Ctrl+1–Ctrl+0 문단 스타일 단축키로 커서 문단 또는 텍스트 다문단 선택에 스타일을 적용합니다. 같은 스타일의 직접 서식 덮어쓰기 확인은 부분 구현이며 한글 원본 동등성은 미검증입니다.
 - HWPX 새 문서, 열기, 저장
 
 지원되는 명령과 검증 범위는 버전마다 추가됩니다. 자세한 현황은 [적용 범위와 제한](#적용-범위와-제한)을 확인하세요.
@@ -95,9 +96,9 @@ han rium은 한컴 한글과 별도로 개발하는 미리보기 문서 편집�
 
 | 버전 | 파일 | SHA-256 |
 | :--- | :--- | :--- |
-| v0.2.9 | `han-rium-setup.exe` | `75E6190C29E45F13086754D70AC836D543AD3376B7FAA1B77F18596979A9B5C9` |
-| v0.2.9 | `han-rium-windows-x86_64.zip` | `3EE67EC545B306DE55AC31C99A88A0C8444D58D2CB22935B5453718C449C9ED7` |
-| v0.2.9 | `han-rium-portable-windows-x86_64.zip` | `C4ABB569748FFF8292A60D4075F7AE53655FE118FCFCBEF99DF195B7ADF9411A` |
+| v0.3.0 | `han-rium-setup.exe` | `3DD0267CE58BFE73130AD0726AD2106061D5AF3E245C6981ADC2B7021FB2070E` |
+| v0.3.0 | `han-rium-windows-x86_64.zip` | `1AD85B110FE2BF7685DD6AFD2CFB4496DD75542EB39ECD9627DCEFCA9F0E59B0` |
+| v0.3.0 | `han-rium-portable-windows-x86_64.zip` | `B254DF6180C21A8D4EFF14D3FE20962801C8C1502D30C3627EE30CE1BE7044AD` |
 
 <details>
 <summary><strong>설치 등록과 검증 범위</strong></summary>

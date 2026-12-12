@@ -57,12 +57,12 @@ cargo run --offline -- "문서.hwpx"
 
 ## 현재 공개 배포
 
-[han rium v0.3.7 — 문단·글자 스타일 추가 및 적용](https://github.com/contentriumkorea/han-rium/releases/tag/v0.3.7)은 `FormatStyleDlg`에서 문단·글자 스타일을 만들고, 선택한 텍스트에 글자 스타일을 적용한다. 글자 스타일의 커서 전용 단어 범위, 스타일 편집·순서 변경·삭제와 한글 2024 UI·문서 동등성은 미검증이다.
+[han rium v0.3.8 — 스타일 관리와 완전 종료](https://github.com/contentriumkorea/han-rium/releases/tag/v0.3.8)은 일반 스타일의 한글·영문 이름 편집, 스타일 순서 변경과 Undo/Redo를 추가했다. 창의 닫기 버튼과 트레이의 완전 종료 메뉴는 앱을 종료한다. 글자 스타일의 커서 전용 단어 범위, 스타일 모양 편집·삭제와 한글 2024 UI·문서 동등성은 미검증이다.
 
 | 파일 | 크기 (bytes) | SHA-256 |
 | :--- | ---: | :--- |
-| `han-rium-setup.exe` | 209,408 | `de071a2bc659bcc1e842387e575f4558ab482da73cfbc50c243e2e7a8c1bb712` |
-| `han-rium-windows-x86_64.zip` | 11,738,845 | `91cde927f2c69748e1c6c32631816d26cc23c9051b15cbc9e7fed40748375a7f` |
-| `han-rium-portable-windows-x86_64.zip` | 11,824,346 | `840922f507cf3f28168de83bb3cca086393a263b09535f6f993760c9a83daac8` |
+| `han-rium-setup.exe` | 209,408 | `080c1f950c3e86fb98ea46afa2f43be9f22fcc4b6aa9aefab50f1167f747da04` |
+| `han-rium-windows-x86_64.zip` | 11,745,485 | `f642ac5284e46386ff2a25b0e881f357fd6c32a514ebae3b96e809423d653f13` |
+| `han-rium-portable-windows-x86_64.zip` | 11,830,986 | `80a6d98a75a3dd03d29d12848596f0aa71fb6a0cfc88096d223816204489353d` |
 
-Release 빌드, 스타일 전용 시험 6개, ZIP CRC·경로·파일 구성과 개인 경로 문자열 검사를 통과했다. GitHub의 세 자산 SHA-256은 로컬 산출물과 일치한다. 온라인 설치기와 앱의 업데이트 확인은 GitHub 최신 정식 릴리스 경로를 사용한다. 이 PC의 기존 설치본 업그레이드·Windows 등록은 아직 검증되지 않았다. 기능 대장은 1,988개 중 partial 281, pending 1,707, parity verified 0이다. Windows 실행 파일은 Authenticode 서명되지 않았다.
+Release 빌드, 스타일 전용 시험 8개, 잠금 의존성 형 검사와 ZIP CRC·경로·파일 구성·비밀정보 패턴·개인 경로 문자열 검사를 통과했다. GitHub 정식 릴리스 자산의 digest는 로컬 산출물과 일치한다. 온라인 설치기와 앱의 업데이트 확인은 GitHub 최신 정식 릴리스 경로를 사용한다. 기능 대장은 1,988개 중 partial 281, pending 1,707, parity verified 0이다. Windows 실행 파일은 Authenticode 서명되지 않았다.

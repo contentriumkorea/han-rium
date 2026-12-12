@@ -57,13 +57,12 @@ cargo run --offline -- "문서.hwpx"
 
 ## 현재 공개 배포
 
-[han rium v0.3.5 — 스타일 찾아가기](https://github.com/contentriumkorea/han-rium/releases/tag/v0.3.5)는 `GotoStyleDlg`를 기존 찾아가기 창의 스타일 모드에 연결한다. 스타일 이름을 선택·입력해 본문 문단으로 이동하며 검색 방향을 반복할 수 있다. 한글 2024 UI 및 모든 문서 컨테이너와의 동등성은 검증하지 않았다. 책갈피 HWPX 저장·재열기 지원은 v0.3.4부터 포함한다.
+[han rium v0.3.6 — 스타일 목록과 문단 스타일 적용](https://github.com/contentriumkorea/han-rium/releases/tag/v0.3.6)은 `FormatStyleDlg`에 문서의 문단·글자 스타일 목록, 검색, 종류 필터, 서식 요약과 문단 스타일 적용을 제공한다. 글자 스타일 적용, 스타일 추가·편집·순서 변경·삭제와 한글 2024 UI 동등성은 검증하지 않았다. 스타일 찾아가기는 v0.3.5, 책갈피 HWPX 저장·재열기는 v0.3.4부터 포함한다.
 
 | 파일 | 크기 (bytes) | SHA-256 |
 | :--- | ---: | :--- |
-| `han-rium-setup.exe` | 209,408 | `04c5c7c7aecba396beda88f8326a08e41f92089847604e5402c547f635068405` |
-| `han-rium-windows-x86_64.zip` | 11,712,255 | `3245521f49628c5d62df1f63a0861a439da39d474048600980c380eaf3906656` |
-| `han-rium-portable-windows-x86_64.zip` | 11,797,756 | `dd063b1b093063e7be88fe61e43743aec1e55049313fac4c6a009237eb34ed99` |
+| `han-rium-setup.exe` | 209,408 | `097dac68fa50a59fe2a8430a6e77d5f5f2b55f8e1bbcdaa0dc39e6ae3cfc80d8` |
+| `han-rium-windows-x86_64.zip` | 11,727,623 | `cfc4d21d6a01e788c8cbcdffb31594e93b67a852b085f15a422907ed3db9320e` |
+| `han-rium-portable-windows-x86_64.zip` | 11,813,124 | `4c2c0b1426fcacbeea84114141fd47a691e86211393ab1ae897db4053db53997` |
 
-세 자산은 오프라인 Release 빌드 후 크기·SHA-256을 검사했고 업데이트·포터블 ZIP의 CRC·경로·파일 구성·개인 경로 문자열을 확인했다. 새 스타일 찾아가기 시험 1개가 통과했으며 이동이 문서와 편집 revision을 바꾸지 않는 범위를 검사했다. 전체 기능 대장은 1,988개 중 partial 280, pending 1,708, parity verified 0이다. 설치본 업그레이드·Windows 등록은 별도 환경에서 아직 검증하지 않았다. Windows 실행 파일은 Authenticode 서명되지 않았다.
-
+세 자산은 오프라인 Release 빌드 후 크기·SHA-256을 검사했고 업데이트·포터블 ZIP의 CRC·경로·파일 구성·개인 경로 문자열을 확인했다. 스타일 목록·문단 적용과 실행 취소, 글자 스타일의 미적용 경계를 확인하는 시험 2개가 통과했다. 전체 기능 대장은 1,988개 중 partial 281, pending 1,707, parity verified 0이다. 설치본 업그레이드·Windows 등록은 실행 중인 설치본을 보존하기 위해 아직 검증하지 않았다. Windows 실행 파일은 Authenticode 서명되지 않았다.

@@ -1,138 +1,69 @@
-<p align="center">
-  <img src="assets/han-rium-cover.svg" alt="han rium — 한국어 문서 편집기" width="100%">
-</p>
+# han rium
 
-<h1 align="center">han rium</h1>
+한글 2024 13.0.0.711의 동작을 분석하며 개발하는 Rust 문서 편집기다. **현재 개발 중이며 원본 한글과 모든 기능·설정·디자인이 동일한 완성품은 아니다.**
 
-<p align="center">
-  <strong>한국어 문서를 만들고 편집하는 독립 문서 편집기</strong><br>
-  본문·표 편집과 HWPX 저장을 지원하고, 일부 문서에서 쪽 번호와 기본 머리말·꼬리말을 표시하는 Windows x64 미리보기입니다.
-</p>
+현재 HWPX 새 문서·열기·저장, 기본 본문/문단 편집과 문단 경계 선택·치환·여러 줄 붙여넣기, 단순 다중 구역 쪽 이동, 문자·문단·용지 서식의 일부, 언어별 글꼴과 한글 2024 참조 PC의 다음/이전 글꼴 순환, 기본 표와 셀 블록·병합·줄/칸 분할·행 추가·줄/칸 삭제의 일부, Tab 셀 이동 환경 설정, 문자열 찾기/바꾸기, Undo/Redo를 구현했다. 글꼴 순환은 참조 PC에서 관찰한 1,372개 순서를 현재 설치 글꼴에 맞춰 필터링하며, 다른 글꼴 목록의 정확한 순서는 미검증이다. PDF는 일부 보존 줄 배치와 제한된 독립 조판을 지원하며, 한 줄 텍스트 전용 SQUEEZE 문단과 표 셀의 넘치는 폭을 PDF에서 가로 축소한다. 다중 줄·개체 혼합은 거부한다. PDF·인쇄 전체 동등성은 검증되지 않았다. 고급 대화상자의 미지원 옵션은 비활성 상태다. HWP5·개체·검토·보안·매크로·대부분의 환경 설정, 실제 IME·교차 구역/셀 선택·마우스 범위 선택·정확한 조판 등의 구현과 비교 검증이 남아 있다.
 
-<p align="center">
-  <a href="https://github.com/contentriumkorea/han-rium/releases/latest"><img src="https://img.shields.io/github/v/release/contentriumkorea/han-rium?label=최신%20버전" alt="최신 버전"></a>
-  <img src="https://img.shields.io/badge/Windows-x64-3659A8" alt="Windows x64">
-  <img src="https://img.shields.io/badge/단계-미리보기-E59C43" alt="미리보기"></p>
+## 실행과 검사
 
-<p align="center">
-  <a href="#빠르게-시작하기">설치하기</a> ·
-  <a href="https://github.com/contentriumkorea/han-rium/releases/latest">다운로드</a> ·
-  <a href="#사용-모습">사용 모습</a> ·
-  <a href="docs/install.md">설치·업데이트 안내</a>
-</p>
+소스와 빌드는 모두 현재 프로젝트 안에 둔다. 외부 `CARGO_TARGET_DIR`을 설정하지 않는다.
 
----
-
-## 빠르게 시작하기
-
-Windows 10/11 x64와 인터넷 연결이 필요합니다. 온라인 설치기를 실행하려면 .NET Framework 4.7.2 이상이 필요합니다. 설치기는 최신 정식 배포본을 확인해 현재 사용자 계정에 설치합니다.
-
-<p align="center">
-  <a href="https://github.com/contentriumkorea/han-rium/releases/latest/download/han-rium-setup.exe"><img src="assets/download-button.svg" alt="han rium 설치기 다운로드" width="300" height="64"></a>
-</p>
-
-[포터블 ZIP 받기](https://github.com/contentriumkorea/han-rium/releases/latest/download/han-rium-portable-windows-x86_64.zip) · [자세한 설치 및 업데이트 방법](docs/install.md)
-
-## 현재 할 수 있는 일
-
-| 01 · HWPX 문서 | 02 · 본문 편집 | 03 · 표와 쪽 설정 |
-| :--- | :--- | :--- |
-| **열고 저장하기** | **한국어 글쓰기** | **기본 구조 다듬기** |
-| 새 문서를 만들고 HWPX 파일을 열어 편집한 내용을 저장합니다. | 본문·문단 편집, 찾기와 바꾸기, 실행 취소와 다시 실행을 지원합니다. | 일부 글자·문단·용지 설정, 기본 표 편집, 간단한 여러 구역 간 쪽 탐색을 지원합니다. |
-
-## 사용 모습
-
-<p align="center">
-  <img src="assets/hwpx-workflow.svg" alt="HWPX 문서 열기, 본문과 표 편집, HWPX 저장 흐름을 설명하는 도식" width="880">
-</p>
-
-**문서를 열고, 내용을 고친 뒤, HWPX로 저장합니다.**
-
-이 그림은 기능 흐름을 설명하는 도식입니다. 실제 프로그램 화면 캡처가 아닙니다.
-
-<details>
-<summary><strong>편집 범위 예시 보기</strong></summary>
-
-- 본문 입력과 문단 나누기, 일부 문자·문단 서식
-- 참조 순서를 현재 설치 글꼴에 맞춰 거르는 다음·이전 글꼴 순환(Alt+Shift+F/G). 다른 PC의 정확한 순서는 아직 검증되지 않았습니다.
-- 문자열 찾기와 바꾸기, Undo와 Redo
-- 기본 표 만들기, 셀 이동과 일부 행·열 편집
-- 표 세로 블록의 제한된 행 정렬: 한 열의 텍스트를 기준으로 행 전체를 옮깁니다. 병합 셀·머리글은 거부하며 한글 원본 동등성은 미검증입니다.
-- 전체 행을 선택한 표에서 논리 열 너비를 균등 배분합니다. 일부 병합 구조와 셀 영역 정보가 있는 표는 거부하며, 한글 원본 동등성은 미검증입니다.
-- 전체 폭 직사각형 행 선택에서 명시 높이 합계를 보존하며 셀 높이를 균등 배분합니다. 자동 높이, 병합 셀, 셀 영역 정보가 있는 표는 거부하며, 한글 원본 동등성은 미검증입니다.
-- 사용자 설정에서 한글 2016/MS Office 2016 단축키 프로필, 명령별 조합, han rium 전용 JSON 모음을 편집할 수 있습니다. 프로필별 입력 모드만 노출하며 필드 전용·네이티브 한글 모음은 미지원입니다.
-- 간단한 여러 문서 구역 사이의 쪽 이동·쪽/줄 찾아가기
-- 현재 쪽·전체 쪽 수 필드를 페이지에 표시하고, 10쪽 이상과 여러 구역의 전체 쪽수를 계산합니다. 단·세로쓰기 등 복합 배치와 한글 원본 동등성은 미검증입니다.
-- 단순 머리말·꼬리말 문단을 페이지 윤곽 보기에서 표시하고 홀짝 쪽 범위와 본문 앵커를 반영합니다. 편집 대화상자·바탕쪽·복합 개체는 미지원입니다.
-- 책갈피 대화상자에서 본문·표 책갈피를 목록으로 보고 이름순/삽입순 정렬, 포인트·한 문단 블록 삽입, 이동·이름 변경·삭제를 할 수 있습니다. HWPX 저장·재열기 후에도 책갈피를 관리하고 범위 안의 한글 본문을 보존합니다. 머리말·꼬리말·각주·바탕쪽 및 한글 2024 동등성은 미구현 또는 미검증입니다.
-- PDF 내보내기는 일부 보존 줄 배치와 제한된 독립 조판을 지원합니다. 한 줄 텍스트 전용 SQUEEZE 문단과 표 셀을 자연 폭이 넘으면 가로 축소해 한 줄에 맞춥니다. 다중 줄 캐시, 이미지·중첩 표 등 개체가 포함된 SQUEEZE 셀은 거부하며 PDF·인쇄 전체 동등성은 검증되지 않았습니다.
-- Ctrl+1–Ctrl+0 문단 스타일 단축키로 커서 문단 또는 텍스트 다문단 선택에 스타일을 적용합니다. 같은 스타일의 직접 서식 덮어쓰기 확인은 부분 구현이며 한글 원본 동등성은 미검증입니다.
-- HWPX 새 문서, 열기, 저장
-
-지원되는 명령과 검증 범위는 버전마다 추가됩니다. 자세한 현황은 [적용 범위와 제한](#적용-범위와-제한)을 확인하세요.
-
-</details>
-
-## 설치 및 배포
-
-| 배포 형태 | 사용 방법 |
-| :--- | :--- |
-| 온라인 설치기 | `han-rium-setup.exe`를 실행합니다. 인터넷으로 최신 정식 패키지를 확인한 뒤 사용자 프로필에 설치합니다. |
-| 포터블 ZIP | 압축을 풀고 `han-rium.exe`를 실행합니다. 실행 파일·Microsoft 런타임·제3자 고지가 들어 있으며 설치 등록이나 바로가기를 만들지 않습니다. |
-| 업데이트 패키지 | `han-rium-windows-x86_64.zip`은 온라인 설치기가 내려받는 본체 파일입니다. 직접 실행하지 않습니다. |
-
-설치 앱은 닫기 버튼을 누르면 알림 영역으로 숨습니다. 트레이 메뉴에서 **han rium 열기**로 다시 열고 **완전히 종료**로 앱을 끝낼 수 있습니다.
-
-## 이렇게 사용하세요
-
-```text
-설치기 실행 → HWPX 문서 열기 또는 새로 만들기 → 본문·표 편집 → HWPX로 저장
+```powershell
+cargo build --offline
+cargo test --offline --all-targets
+cargo run --offline
+# 또는 HWPX를 지정한다.
+cargo run --offline -- "문서.hwpx"
 ```
 
-## 적용 범위와 제한
+개발 실행 파일은 `target/debug/han-rium.exe`다. 오프라인 명령은 의존성이 이미 준비된 이 환경을 기준으로 한다. 다른 환경에서는 `Cargo.lock`에 고정된 의존성을 먼저 받아야 한다.
 
-han rium은 한컴 한글과 별도로 개발하는 미리보기 문서 편집기입니다. 한컴 한글의 전체 기능·설정·파일 동작과 동일하지 않습니다. 현재 배포는 HWPX 중심이며 HWP5 문서, 정밀 조판, 개체·검토·보안·매크로와 다수의 고급 설정은 구현 또는 동등성 검증이 끝나지 않았습니다. 중요한 원본 문서는 별도 백업을 보관하고 복사본으로 먼저 확인하세요.
+현재 읽기 전용으로 여는 구조와 저장 보존 경계는 [문서 엔진 경계](docs/engine-boundaries.md)에 있다. 수정하지 않은 HWPX는 원본 바이트를 유지하며, 알려진 내용 손실과 파일 외부 변경은 저장을 차단한다. 이것이 모든 문서의 완전한 호환성을 뜻하지는 않는다.
 
-설치기와 실행 파일은 Authenticode 코드 서명되지 않았습니다. Windows에서 게시자를 확인할 수 없는 경고가 나타날 수 있습니다. 보안 경고를 끄지 말고 공식 GitHub 릴리스에서 받은 파일인지와 아래 SHA-256을 확인하세요.
+## 분석과 구현 상태
 
-### 현재 정식 배포 파일 해시
+- [세부 기능 탐색](AI%20Worklog/한글%20딥%20분석/한글%20세부%20기능%20탐색.html): 도움말·명령·단축키·API·대화상자 설정과 한국어 설치 XML 차이 검색.
+- [딥 분석 보고서](AI%20Worklog/한글%20딥%20분석/한글%202024%20딥%20분석%20보고서.md): 분석 근거, 실제 확인한 경로, 남은 작업.
+- [명령별 호환성 대장](docs/compatibility.json): 부분 구현과 미구현, 동등성 검증 여부를 구분.
+- `AI Worklog/한글 딥 분석/조사.cany`: Craft Anything 조사·발견·미해결 질문·근거 원장.
 
-| 버전 | 파일 | SHA-256 |
-| :--- | :--- | :--- |
-| v0.3.4 | `han-rium-setup.exe` | `AD77AE6A46504163A45A658BCF63B6B237210C0A33292FB165E8078DAB78F770` |
-| v0.3.4 | `han-rium-windows-x86_64.zip` | `1955920538035BB080CF0B0B7CCDE674A7868CF156CF9B33733D7B4AAD0C64F3` |
-| v0.3.4 | `han-rium-portable-windows-x86_64.zip` | `811C13A7120E391AC558A76F2A13C0770FE5B6C0F0CCFDC98E8A2F4CF2F56D1E` |
+원본 프로그램의 실행 파일·DLL·아이콘·글꼴·역컴파일 소스는 제품에 포함하지 않는다. `AI Worklog`의 참조 자료는 분석용이며 앱/배포물과 구분한다. 제품 엔진은 독립 Rust 코드와 오픈소스 의존성을 사용하며 한글 COM에 의존하지 않는다.
 
-<details>
-<summary><strong>설치 등록과 검증 범위</strong></summary>
+실행 중인 개발 빌드를 유지하며 검사할 때는 `cargo test --offline --target-dir target/verification --all-targets`와 `cargo build --offline --target-dir target/verification`을 사용한다. 이 경로도 현재 프로젝트 안에 있다.
 
-온라인 설치는 현재 Windows 사용자 계정에 설치합니다. 바탕화면·시작 메뉴 바로가기와 Windows 제거 항목을 만들며 관리자 권한이나 작업표시줄 자동 고정을 요청하지 않습니다. 업데이트는 앱의 **정보 → 업데이트 확인**에서 최신 설치기를 내려받아 앱을 닫고 실행하는 수동 방식입니다. 사용자 문서와 앱 설정 폴더는 제거 과정에서 삭제하지 않습니다.
+앱 설정의 기본 저장 위치는 운영체제의 앱 데이터 영역이다. `HAN_RIUM_PROFILE_PATH`로 별도 시험 파일을 지정할 수 있으며, 작업 기록의 시험 런처는 프로젝트 안의 프로필 파일을 사용한다. 소스·빌드 캐시는 프로젝트 안에 유지한다.
 
-포터블 ZIP에는 실행 파일, Microsoft Visual C++ 런타임 DLL, 제3자 라이선스 고지가 들어 있습니다. 실행 중에는 사용자 프로필 설정을 사용할 수 있으나, 파일을 옮기거나 지워도 설정이 함께 이동하는 방식은 보장하지 않습니다.
+선택적 화면 검사 도구는 `cargo build --offline --features visual-check --bin han-rium-visual-check`로 빌드한다. 실행 인수는 새 시험 HWPX와 새 PPM의 절대경로이며 선택적으로 `block`, `merge`, `split`, `clamped`, `split-applied`, `delete`, `delete-applied`, `text-selection`, `text-format` 등을 덧붙일 수 있다. 인수 경로에 이미 있는 파일은 거부하며, 숨긴 비활성 창에서 자체 프레임버퍼를 저장하고 종료한다. `text-format`는 이번에 만든 시험 문서에 서식을 적용하고 같은 경로에 저장·재열기한다. `split-applied`, `delete-applied`, `text-format`는 자체 egui 입력으로 적용하며 Windows 입력은 보내지 않는다. 기본 실행 파일이나 패키징 대상에 추가하지 않는다.
 
-v0.3.4에서 확인한 항목은 오프라인 x64 Release 빌드, 설치기·업데이트 ZIP·독립 포터블 ZIP의 파일 구성·CRC·크기·SHA-256입니다. 책갈피 대화상자 관련 시험 4개가 통과했고, HWPX 저장·재열기 뒤 목록 노출·중복 삽입 차단·이름 변경·삭제와 Unicode 본문 보존을 확인했습니다. 온라인 설치기의 실제 최신 패키지 다운로드·설치·업데이트·제거, 설치 등록, 책갈피 UI 직접 사용, 여러 Windows 버전·장치 및 한글 2024 동등성은 별도 검증이 필요합니다.
+표 안에서 F5로 셀 블록을 시작하고, 한 번 더 F5를 누른 뒤 방향키로 범위를 넓혀 M으로 합칠 수 있다. S는 셀 나누기, F7/F8은 칸/줄 선택, Esc는 해제다. 자세한 현재 동작과 제한은 [표 편집 안내](docs/table-editing.md)에 있다.
 
-제3자 구성요소의 저작권·라이선스 전문은 [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt)에 있습니다. han rium 소스 코드는 이 배포 저장소에 포함되어 있지 않습니다.
+문단 경계를 포함한 Shift+좌우 선택·삭제·치환·일반 텍스트 복사/붙여넣기는 [본문 편집 안내](docs/text-editing.md)에 있다. 다중 문단 글자·문단 서식도 연결했다. 혼합 값 표시·UI의 같은 값 명시 적용과 실제 Windows IME의 동등성 검증은 남아 있다.
 
-</details>
+혼합 서식 입력란과 명시 적용을 보완했다. 현재 전체151개 검사와 숨김 화면 검증은 통과했으며, 원본과 모든 기능이 동일한 상태는 아니다. 최신 검증 범위는 [IME 조합 입력](docs/ime.md)과 `AI Worklog/한글 딥 분석/다문단 IME 최종 검증 요약.json`에 기록했다.
 
-<details>
-<summary><strong>English overview</strong></summary>
+문단 끝 서식의 입력·Enter·강조·치환 상속을 보완했다. 원본51편집조건과5개 모두 바꾸기 조건을 대조했고, 상세 범위와 남은 질문은 `AI Worklog/한글 딥 분석/끝 서식 구현 검증 요약.json`에 기록했다.
 
-han rium is an independent preview document editor for Windows 10/11 x64. It can create, open, edit, and save HWPX documents, with a developing set of text, paragraph, table, simple multi-section page-navigation, and limited page-number and header/footer rendering features. It is not feature-equivalent to Hancom Hangeul; HWP5 and many advanced layout, object, review, security, macro, and settings workflows remain unsupported or unverified. The online installer fetches the latest stable package and requires .NET Framework 4.7.2 or later. The installer and executable are not Authenticode-signed. The portable package includes the Microsoft runtime and third-party notices.
+줄별 글자 높이·마지막 줄의 끝 서식·고정/비율 줄 간격과 단위를 보완했다. 원본 29개 저장 줄 캐시와 현재 검증 범위는 [문단 줄 배치](docs/paragraph-layout.md)에 있다.
 
-</details>
+음수 줄 간격의 읽기·실제 편집·저장과 위로 진행하는 줄 배치를 지원한다. 사용 중인 HWPX 코덱의 작은 수정본과 원본 해시·라이선스는 `src/dependencies/hwpforge-smithy-hwpx/`에 보존했다.
 
----
+위·아래/Home/End와 Shift 선택을 시각 줄 이동 엔진에 연결했다. 원본 자동화228조건과 Shift 없는 Windows 키114조건을 대조했다. 실제 Home/End의 가로 목표 초기화와 ‘글꼴에 어울리는 빈칸’의 폭을 반영했다. Shift 키 전달과 커닝의 추가 검증 범위는 [시각 줄 이동](docs/text-navigation.md)에 있다. 현재59개 명령이 부분 구현 상태이며 전수 동등성은 아직 미완료다.
 
-<p align="center">
-  <strong>Contentrium · 콘텐츠리움</strong><br>
-  <a href="https://github.com/contentriumkorea/han-rium/releases/latest">Latest release</a> ·
-  <a href="THIRD_PARTY_NOTICES.txt">Third-party notices</a>
-</p>
+빈칸 폭과 커닝을 같은 글자 조판 경로에서 처리하도록 보완했다. 원본의 두 페이지 이미지와 네 옵션 조합·첫 공백을 비교하고 적용/취소/저장/Undo를 검사했다. 세부 범위와 남은 절대 픽셀 차이는 [글자 간격](docs/typography.md)에 기록했다.
 
-<sub>han rium is an independent product. Hancom, Hangeul, HWP, and HWPX are trademarks or product names of their respective owners. This project is not affiliated with or endorsed by Hancom.</sub>
+조합 중인 한글을 확정 문서와 분리해 취소·저장·Undo/Redo·중첩 표 입력을 보완했다. 실제 Windows IME 후보 창과 종료 이벤트 순서의 원본 대조는 남아 있다. 화면 검사의 `ime-preview`와 `ime-commit` 모드는 앱 내부 이벤트만 주입하며 시스템 입력을 보내지 않는다.
 
-<p align="center">
-  <a href="https://contentrium.com/"><img src="assets/contentrium-home.svg" alt="Contentrium 홈페이지" width="280" height="56"></a>
-</p>
+여러 문단 조합을 본문에 표시하고 이동한 표·뒤 문단의 위치와 기존 글자 서식을 보존하도록 보완했다. 빈 Preedit 뒤 확정 범위도 유지한다. 이전 화면 검사의 숨김 표기는 설정만 근거로 했음을 정정한다. 현재는 eframe의 초기 숨김 요청을 보완하고 실제 Windows 편집 창의 숨김·비전경을 조회했다. 상세 범위와 미완료 사항은 [IME 검증](docs/ime.md)에 있다.
+
+## 현재 공개 배포
+
+[han rium v0.3.5 — 스타일 찾아가기](https://github.com/contentriumkorea/han-rium/releases/tag/v0.3.5)는 `GotoStyleDlg`를 기존 찾아가기 창의 스타일 모드에 연결한다. 스타일 이름을 선택·입력해 본문 문단으로 이동하며 검색 방향을 반복할 수 있다. 한글 2024 UI 및 모든 문서 컨테이너와의 동등성은 검증하지 않았다. 책갈피 HWPX 저장·재열기 지원은 v0.3.4부터 포함한다.
+
+| 파일 | 크기 (bytes) | SHA-256 |
+| :--- | ---: | :--- |
+| `han-rium-setup.exe` | 209,408 | `04c5c7c7aecba396beda88f8326a08e41f92089847604e5402c547f635068405` |
+| `han-rium-windows-x86_64.zip` | 11,712,255 | `3245521f49628c5d62df1f63a0861a439da39d474048600980c380eaf3906656` |
+| `han-rium-portable-windows-x86_64.zip` | 11,797,756 | `dd063b1b093063e7be88fe61e43743aec1e55049313fac4c6a009237eb34ed99` |
+
+세 자산은 오프라인 Release 빌드 후 크기·SHA-256을 검사했고 업데이트·포터블 ZIP의 CRC·경로·파일 구성·개인 경로 문자열을 확인했다. 새 스타일 찾아가기 시험 1개가 통과했으며 이동이 문서와 편집 revision을 바꾸지 않는 범위를 검사했다. 전체 기능 대장은 1,988개 중 partial 280, pending 1,708, parity verified 0이다. 설치본 업그레이드·Windows 등록은 별도 환경에서 아직 검증하지 않았다. Windows 실행 파일은 Authenticode 서명되지 않았다.
+

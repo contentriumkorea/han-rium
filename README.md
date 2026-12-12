@@ -65,5 +65,5 @@ cargo run --offline -- "문서.hwpx"
 | `han-rium-windows-x86_64.zip` | 11,742,788 | `2b412d9e803aa26c457e1d19d031a712037be71dad96b6393d6dd3dc0ccf61d2` |
 | `han-rium-portable-windows-x86_64.zip` | 11,828,289 | `070e6f26d94a9e8c54ade193b5ca3e1f30d463fc758f6c25610ca8d5a9f7ee07` |
 
-Release 빌드, 잠금 의존성 검사, 스타일 관리자 집중 시험 12개, rustfmt 검사와 ZIP CRC 검사를 통과했다. v0.3.11 설치·등록·종료 검증은 배포 작업 기록에 결과를 추가한다. 기능 대장은 1,988개 중 partial 283, pending 1,705, parity verified 0이다. 전체 기능 동등성은 미완료이며 Windows 실행 파일과 설치기는 Authenticode 서명되지 않았다.
+Release 빌드, 잠금 의존성 검사, 스타일 관리자 집중 시험 12개, rustfmt 검사와 ZIP CRC 검사를 통과했다. v0.3.11은 설치·Windows 등록 및 설치 파일과 릴리스 파일의 SHA-256 일치를 확인했다. 동일 바이너리에서 제목 표시줄 X를 눌렀을 때 프로세스가 종료되는 것도 확인했다. 상세 기록은 `AI Worklog/한글 딥 분석/v0.3.11 스타일 모양 편집 배포 및 설치 484.md`에 있다. 기능 대장은 1,988개 중 partial 283, pending 1,705, parity verified 0이다. 전체 기능 동등성은 미완료이며 Windows 실행 파일과 설치기는 Authenticode 서명되지 않았다.
 

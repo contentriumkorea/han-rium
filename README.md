@@ -57,12 +57,12 @@ cargo run --offline -- "문서.hwpx"
 
 ## 현재 공개 배포
 
-[han rium v0.3.8 — 스타일 관리와 완전 종료](https://github.com/contentriumkorea/han-rium/releases/tag/v0.3.8)은 일반 스타일의 한글·영문 이름 편집, 스타일 순서 변경과 Undo/Redo를 추가했다. 창의 닫기 버튼과 트레이의 완전 종료 메뉴는 앱을 종료한다. 글자 스타일의 커서 전용 단어 범위, 스타일 모양 편집·삭제와 한글 2024 UI·문서 동등성은 미검증이다.
+[han rium v0.3.9 — 스타일 안전 삭제](https://github.com/contentriumkorea/han-rium/releases/tag/v0.3.9)은 문단 스타일을 대체 스타일로 바꾸어 삭제하는 경로를 추가했다. 같은 글자 모양을 쓰는 텍스트가 확인되면 글자 스타일 삭제를 막아 서식 손실을 예방한다. 글자 스타일 적용 출처를 문서 모델에서 식별할 수 없어 삭제 범위가 제한되며, 한글 2024 UI·문서 동등성은 미검증이다.
 
 | 파일 | 크기 (bytes) | SHA-256 |
 | :--- | ---: | :--- |
-| `han-rium-setup.exe` | 209,408 | `080c1f950c3e86fb98ea46afa2f43be9f22fcc4b6aa9aefab50f1167f747da04` |
-| `han-rium-windows-x86_64.zip` | 11,745,485 | `f642ac5284e46386ff2a25b0e881f357fd6c32a514ebae3b96e809423d653f13` |
-| `han-rium-portable-windows-x86_64.zip` | 11,830,986 | `80a6d98a75a3dd03d29d12848596f0aa71fb6a0cfc88096d223816204489353d` |
+| `han-rium-setup.exe` | 209,408 | `153e72511d1076cb033dcf11221f6d2b4945a01ade06985d4b5be640dc9290ea` |
+| `han-rium-windows-x86_64.zip` | 11,755,701 | `ea9a5b0b872be7b1343568510570dc438c819b246d4dfed3ada45b57c729f692` |
+| `han-rium-portable-windows-x86_64.zip` | 11,841,202 | `b8afa2f88123458ec7ddada1070f0bfc189bbb004270a040b05bea0d68d17d95` |
 
-Release 빌드, 스타일 전용 시험 8개, 잠금 의존성 형 검사와 ZIP CRC·경로·파일 구성·비밀정보 패턴·개인 경로 문자열 검사를 통과했다. GitHub 정식 릴리스 자산의 digest는 로컬 산출물과 일치한다. 온라인 설치기와 앱의 업데이트 확인은 GitHub 최신 정식 릴리스 경로를 사용한다. 기능 대장은 1,988개 중 partial 281, pending 1,707, parity verified 0이다. Windows 실행 파일은 Authenticode 서명되지 않았다.
+Release 빌드, 잠금 의존성 `cargo check --offline --locked -j 1 --bin han-rium`과 ZIP CRC 검사를 통과했다. GitHub 정식 릴리스 자산 digest와 크기는 로컬 산출물과 일치한다. 온라인 설치기와 앱의 업데이트 확인은 GitHub 최신 정식 릴리스 경로를 사용한다. 기능 대장은 1,988개 중 partial 282, pending 1,706, parity verified 0이다. Windows 실행 파일은 Authenticode 서명되지 않았다.

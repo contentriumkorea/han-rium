@@ -96,9 +96,9 @@ han rium은 한컴 한글과 별도로 개발하는 미리보기 문서 편집�
 
 | 버전 | 파일 | SHA-256 |
 | :--- | :--- | :--- |
-| v0.3.0 | `han-rium-setup.exe` | `3DD0267CE58BFE73130AD0726AD2106061D5AF3E245C6981ADC2B7021FB2070E` |
-| v0.3.0 | `han-rium-windows-x86_64.zip` | `1AD85B110FE2BF7685DD6AFD2CFB4496DD75542EB39ECD9627DCEFCA9F0E59B0` |
-| v0.3.0 | `han-rium-portable-windows-x86_64.zip` | `B254DF6180C21A8D4EFF14D3FE20962801C8C1502D30C3627EE30CE1BE7044AD` |
+| v0.3.1 | `han-rium-setup.exe` | `FF17F5C918361BF19FC4334E5458389B66FE91D5241F14204FC2A7706327B96C` |
+| v0.3.1 | `han-rium-windows-x86_64.zip` | `2272F674F22603B36738B221007B9F872071839E70B7B8A950E823B64074B895` |
+| v0.3.1 | `han-rium-portable-windows-x86_64.zip` | `8294FB98F089249556EF1F29462CE0537E1EA3A6457AAD68AD7E0B12FCE06E59` |
 
 <details>
 <summary><strong>설치 등록과 검증 범위</strong></summary>
@@ -107,7 +107,7 @@ han rium은 한컴 한글과 별도로 개발하는 미리보기 문서 편집�
 
 포터블 ZIP에는 실행 파일, Microsoft Visual C++ 런타임 DLL, 제3자 라이선스 고지가 들어 있습니다. 실행 중에는 사용자 프로필 설정을 사용할 수 있으나, 파일을 옮기거나 지워도 설정이 함께 이동하는 방식은 보장하지 않습니다.
 
-이 배포에서 확인한 항목은 Windows x64 릴리스 빌드, PE 런타임 의존성, 세 배포 파일의 구성·SHA-256과 GitHub 다운로드입니다. v0.3.0 설치기를 통한 실제 설치·업데이트는 아직 확인되지 않았습니다. 실행 중 UI·트레이 상호작용, 제거 실행, 여러 Windows 버전과 장치에서의 동작, 전체 문서 호환성은 별도 검증이 필요합니다.
+이 배포에서 확인한 항목은 Windows x64 릴리스 빌드, PE 런타임 의존성, 세 배포 파일의 구성·SHA-256, ZIP 무결성 및 GitHub 공개 자산의 SHA-256 메타데이터 일치입니다. v0.3.1 설치기를 통한 실제 설치·업데이트는 현재 설치 앱이 실행 중이어서 이 PC에서 수행하지 않았습니다. 실행 중 UI·트레이 상호작용, 제거 실행, 여러 Windows 버전과 장치에서의 동작, 전체 문서 호환성은 별도 검증이 필요합니다.
 
 제3자 구성요소의 저작권·라이선스 전문은 [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt)에 있습니다. han rium 소스 코드는 이 배포 저장소에 포함되어 있지 않습니다.
 

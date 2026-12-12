@@ -65,4 +65,4 @@ cargo run --offline -- "문서.hwpx"
 | `han-rium-windows-x86_64.zip` | 11,755,701 | `ea9a5b0b872be7b1343568510570dc438c819b246d4dfed3ada45b57c729f692` |
 | `han-rium-portable-windows-x86_64.zip` | 11,841,202 | `b8afa2f88123458ec7ddada1070f0bfc189bbb004270a040b05bea0d68d17d95` |
 
-Release 빌드, 잠금 의존성 `cargo check --offline --locked -j 1 --bin han-rium`과 ZIP CRC 검사를 통과했다. GitHub 정식 릴리스 자산 digest와 크기는 로컬 산출물과 일치한다. 온라인 설치기와 앱의 업데이트 확인은 GitHub 최신 정식 릴리스 경로를 사용한다. 기능 대장은 1,988개 중 partial 282, pending 1,706, parity verified 0이다. Windows 실행 파일은 Authenticode 서명되지 않았다.
+Release 빌드, 잠금 의존성 `cargo check --offline --locked -j 1 --bin han-rium`과 ZIP CRC 검사를 통과했다. GitHub 정식 릴리스 자산 digest·크기는 로컬 산출물과 일치한다. 온라인 설치기가 최신 정식 릴리스에서 0.3.9를 받아 설치했고 Windows 등록·바로가기·설치 바이너리 해시를 확인했다. 기능 대장은 1,988개 중 partial 282, pending 1,706, parity verified 0이다. Windows 실행 파일은 Authenticode 서명되지 않았다.

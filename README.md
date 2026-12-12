@@ -6,7 +6,7 @@
 
 <p align="center">
   <strong>한국어 문서를 만들고 편집하는 독립 문서 편집기</strong><br>
-  본문과 표를 다듬고 HWPX로 저장하는 Windows x64 미리보기입니다.
+  본문·표 편집과 HWPX 저장을 지원하고, 일부 문서에서 쪽 번호와 기본 머리말·꼬리말을 표시하는 Windows x64 미리보기입니다.
 </p>
 
 <p align="center">
@@ -62,6 +62,8 @@ Windows 10/11 x64와 인터넷 연결이 필요합니다. 온라인 설치기를
 - 전체 폭 직사각형 행 선택에서 명시 높이 합계를 보존하며 셀 높이를 균등 배분합니다. 자동 높이, 병합 셀, 셀 영역 정보가 있는 표는 거부하며, 한글 원본 동등성은 미검증입니다.
 - 사용자 설정에서 한글 2016/MS Office 2016 단축키 프로필, 명령별 조합, han rium 전용 JSON 모음을 편집할 수 있습니다. 프로필별 입력 모드만 노출하며 필드 전용·네이티브 한글 모음은 미지원입니다.
 - 간단한 여러 문서 구역 사이의 쪽 이동·쪽/줄 찾아가기
+- 현재 쪽·전체 쪽 수 필드를 페이지에 표시하고, 10쪽 이상과 여러 구역의 전체 쪽수를 계산합니다. 단·세로쓰기 등 복합 배치와 한글 원본 동등성은 미검증입니다.
+- 단순 머리말·꼬리말 문단을 페이지 윤곽 보기에서 표시하고 홀짝 쪽 범위와 본문 앵커를 반영합니다. 편집 대화상자·바탕쪽·복합 개체는 미지원입니다.
 - PDF 내보내기는 일부 보존 줄 배치와 제한된 독립 조판을 지원합니다. 한 줄 텍스트 전용 SQUEEZE 문단과 표 셀을 자연 폭이 넘으면 가로 축소해 한 줄에 맞춥니다. 다중 줄 캐시, 이미지·중첩 표 등 개체가 포함된 SQUEEZE 셀은 거부하며 PDF·인쇄 전체 동등성은 검증되지 않았습니다.
 - Ctrl+1–Ctrl+0 문단 스타일 단축키로 커서 문단 또는 텍스트 다문단 선택에 스타일을 적용합니다. 같은 스타일의 직접 서식 덮어쓰기 확인은 부분 구현이며 한글 원본 동등성은 미검증입니다.
 - HWPX 새 문서, 열기, 저장
@@ -96,9 +98,9 @@ han rium은 한컴 한글과 별도로 개발하는 미리보기 문서 편집�
 
 | 버전 | 파일 | SHA-256 |
 | :--- | :--- | :--- |
-| v0.3.1 | `han-rium-setup.exe` | `FF17F5C918361BF19FC4334E5458389B66FE91D5241F14204FC2A7706327B96C` |
-| v0.3.1 | `han-rium-windows-x86_64.zip` | `2272F674F22603B36738B221007B9F872071839E70B7B8A950E823B64074B895` |
-| v0.3.1 | `han-rium-portable-windows-x86_64.zip` | `8294FB98F089249556EF1F29462CE0537E1EA3A6457AAD68AD7E0B12FCE06E59` |
+| v0.3.2 | `han-rium-setup.exe` | `838F953B2B557343B4FF8644043391E8DE7492923B86184F6090BD47542C25E5` |
+| v0.3.2 | `han-rium-windows-x86_64.zip` | `D29BD89B02311EE1114E0EBF3AC73B0C3AB711C0B0BA3E9B982FE1FD34286DC5` |
+| v0.3.2 | `han-rium-portable-windows-x86_64.zip` | `150638FF06DA85FEDDA184CF87ED1DB6AA3A3D31E94ECDEFB9323D847BFF7294` | |
 
 <details>
 <summary><strong>설치 등록과 검증 범위</strong></summary>
@@ -107,7 +109,7 @@ han rium은 한컴 한글과 별도로 개발하는 미리보기 문서 편집�
 
 포터블 ZIP에는 실행 파일, Microsoft Visual C++ 런타임 DLL, 제3자 라이선스 고지가 들어 있습니다. 실행 중에는 사용자 프로필 설정을 사용할 수 있으나, 파일을 옮기거나 지워도 설정이 함께 이동하는 방식은 보장하지 않습니다.
 
-이 배포에서 확인한 항목은 Windows x64 릴리스 빌드, PE 런타임 의존성, 세 배포 파일의 구성·SHA-256, ZIP 무결성 및 GitHub 공개 자산의 SHA-256 메타데이터 일치입니다. v0.3.1 설치기를 통한 실제 설치·업데이트는 현재 설치 앱이 실행 중이어서 이 PC에서 수행하지 않았습니다. 실행 중 UI·트레이 상호작용, 제거 실행, 여러 Windows 버전과 장치에서의 동작, 전체 문서 호환성은 별도 검증이 필요합니다.
+v0.3.2에서 확인한 항목은 Windows x64 릴리스 빌드, PE 런타임 의존성, 세 배포 파일의 구성·SHA-256과 ZIP 무결성입니다. 온라인 설치기의 실제 다운로드·첫 설치·기존 설치 업데이트·제거는 이번 릴리스 준비에서 실행 검증하지 않았습니다. 실행 중 UI·트레이 상호작용, 여러 Windows 버전과 장치에서의 동작, 전체 문서 호환성도 별도 검증이 필요합니다.
 
 제3자 구성요소의 저작권·라이선스 전문은 [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt)에 있습니다. han rium 소스 코드는 이 배포 저장소에 포함되어 있지 않습니다.
 
@@ -116,7 +118,7 @@ han rium은 한컴 한글과 별도로 개발하는 미리보기 문서 편집�
 <details>
 <summary><strong>English overview</strong></summary>
 
-han rium is an independent preview document editor for Windows 10/11 x64. It can create, open, edit, and save HWPX documents, with a developing set of text, paragraph, table, and simple multi-section page-navigation features. It is not feature-equivalent to Hancom Hangeul; HWP5 and many advanced layout, object, review, security, macro, and settings workflows remain unsupported or unverified. The online installer fetches the latest stable package and requires .NET Framework 4.7.2 or later. The installer and executable are not Authenticode-signed. The portable package includes the Microsoft runtime and third-party notices.
+han rium is an independent preview document editor for Windows 10/11 x64. It can create, open, edit, and save HWPX documents, with a developing set of text, paragraph, table, simple multi-section page-navigation, and limited page-number and header/footer rendering features. It is not feature-equivalent to Hancom Hangeul; HWP5 and many advanced layout, object, review, security, macro, and settings workflows remain unsupported or unverified. The online installer fetches the latest stable package and requires .NET Framework 4.7.2 or later. The installer and executable are not Authenticode-signed. The portable package includes the Microsoft runtime and third-party notices.
 
 </details>
 

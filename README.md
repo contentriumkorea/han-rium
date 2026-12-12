@@ -57,12 +57,13 @@ cargo run --offline -- "문서.hwpx"
 
 ## 현재 공개 배포
 
-[han rium v0.3.10 — 다음 문단 스타일 편집](https://github.com/contentriumkorea/han-rium/releases/tag/v0.3.10)은 문단 스타일의 이름·영문 이름과 다음 문단 스타일을 함께 편집하고 한 번의 실행 취소로 저장한다. 스타일 삭제 시 참조 재매핑도 보완했다. 모양 편집과 한글 2024 UI·문서 동등성은 미검증이다.
+[han rium v0.3.11 — 스타일 모양 편집과 종료 개선](https://github.com/contentriumkorea/han-rium/releases/tag/v0.3.11)은 문단·글자 스타일의 모양 편집을 추가하고 앱 종료 뒤 트레이 백그라운드 실행을 제거했다. 알려진 직접 서식 보존·HWPX 왕복·Undo/Redo는 시험했지만 한글 2024 UI·문서 동등성과 글자 스타일의 직접 서식 전파는 미검증이다.
 
 | 파일 | 크기 (bytes) | SHA-256 |
 | :--- | ---: | :--- |
-| `han-rium-setup.exe` | 209,408 | `25e70847a57c3b38802c4a817fd2ad55e843cd26ebcca078c513d2360e399d50` |
-| `han-rium-windows-x86_64.zip` | 11,755,918 | `9eee9348d129284fe2b9c553ef5af6652b20fc74ccf5dfef2c3cc86bc7645c59` |
-| `han-rium-portable-windows-x86_64.zip` | 11,841,419 | `4b9ae092c66698332f0a13d11552121d3028f604f64dd6fc05045e2e8cf1d723` |
+| `han-rium-setup.exe` | 209,408 | `185b6ede10b068ad6f4894cdefc27cebf2187d1e3dca6fc51ad5b52c285de822` |
+| `han-rium-windows-x86_64.zip` | 11,742,788 | `2b412d9e803aa26c457e1d19d031a712037be71dad96b6393d6dd3dc0ccf61d2` |
+| `han-rium-portable-windows-x86_64.zip` | 11,828,289 | `070e6f26d94a9e8c54ade193b5ca3e1f30d463fc758f6c25610ca8d5a9f7ee07` |
 
-Release 빌드, 잠금 의존성 검사, 스타일 관리자 집중 시험 9개, rustfmt 검사와 ZIP CRC 검사를 통과했다. 온라인 설치기로 0.3.10을 설치하고 Windows 등록 및 설치 바이너리 SHA-256을 확인했다. 기능 대장은 1,988개 중 partial 283, pending 1,705, parity verified 0이다. 전체 기능 동등성은 미완료이며 Windows 실행 파일과 설치기는 Authenticode 서명되지 않았다.
+Release 빌드, 잠금 의존성 검사, 스타일 관리자 집중 시험 12개, rustfmt 검사와 ZIP CRC 검사를 통과했다. v0.3.11 설치·등록·종료 검증은 배포 작업 기록에 결과를 추가한다. 기능 대장은 1,988개 중 partial 283, pending 1,705, parity verified 0이다. 전체 기능 동등성은 미완료이며 Windows 실행 파일과 설치기는 Authenticode 서명되지 않았다.
+
